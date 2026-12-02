@@ -134,7 +134,7 @@ export default function HomePage() {
                   className="hero__portrait"
                   src="/images/ganesan.webp"
                   alt={`Portrait of ${PROFILE.name}`}
-                  width={768}
+                  width={1024}
                   height={768}
                   fetchPriority="high"
                 />

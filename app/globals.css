@@ -211,13 +211,12 @@
 
 @media (min-width: 640px) {
   .hero__top {
-    grid-template-columns: minmax(0, 1fr) clamp(220px, 32vw, 420px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
-    column-gap: var(--s-7);
+    column-gap: var(--gutter);
   }
 
   .hero__portrait {
-    aspect-ratio: 1;
     max-height: 54svh;
     margin-top: var(--s-4);
   }

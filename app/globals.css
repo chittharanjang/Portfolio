@@ -228,3 +228,11 @@ main > #skills.section {
   height: auto;
   min-height: 100svh;
 }
+
+/* Card headings at the 18px set in their markup (the kit's h3 size overrides it). */
+#skills h3,
+#experience h3 {
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}

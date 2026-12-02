@@ -12,8 +12,8 @@ export default function SkillsEcosystem() {
         </div>
 
         <div className="grid items-start gap-6">
-          <div className="span-6 flex flex-col gap-5">
-            <div className="rounded-[var(--r-md)] border border-[var(--line)] bg-[var(--surface)]/45 p-5">
+          <div className="span-6 flex flex-col gap-4">
+            <div className="rounded-[var(--r-md)] border border-[var(--line)] bg-[var(--surface)]/45 p-4">
               <h3 className="text-[18px] font-medium text-[var(--ink)]">
                 Top skills &amp; focus areas
               </h3>
@@ -31,8 +31,8 @@ export default function SkillsEcosystem() {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-              <div className="rounded-[var(--r-md)] border border-[var(--line)] bg-[var(--bg)] p-5">
+            <div className="flex flex-col gap-4 sm:flex-row">
+              <div className="flex-1 rounded-[var(--r-md)] border border-[var(--line)] bg-[var(--bg)] p-4">
                 <h3 className="text-[18px] font-medium text-[var(--ink)]">
                   Education
                 </h3>
@@ -47,7 +47,7 @@ export default function SkillsEcosystem() {
                 </p>
               </div>
 
-              <div className="rounded-[var(--r-md)] border border-[var(--line)] bg-[var(--bg)] p-5">
+              <div className="flex-1 rounded-[var(--r-md)] border border-[var(--line)] bg-[var(--bg)] p-4">
                 <h3 className="text-[18px] font-medium text-[var(--ink)]">
                   Certifications &amp; awards
                 </h3>
@@ -62,7 +62,7 @@ export default function SkillsEcosystem() {
               </div>
             </div>
 
-            <div className="rounded-[var(--r-md)] border border-[var(--line)] bg-[var(--bg)] p-5">
+            <div className="rounded-[var(--r-md)] border border-[var(--line)] bg-[var(--bg)] p-4">
               <h3 className="text-[18px] font-medium text-[var(--ink)]">
                 Languages
               </h3>

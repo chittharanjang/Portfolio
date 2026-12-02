@@ -156,7 +156,7 @@
 .tag-pill {
   display: inline-flex;
   align-items: center;
-  padding: 6px 12px;
+  padding: 4px 12px;
   border-radius: var(--r-sm);
   background: var(--surface);
   border: 1px solid var(--line);
@@ -220,4 +220,11 @@
     max-height: 54svh;
     margin-top: var(--s-4);
   }
+}
+
+/* Content taller than the screen grows its section instead of running into the next one. */
+main > #experience.section,
+main > #skills.section {
+  height: auto;
+  min-height: 100svh;
 }

@@ -223,10 +223,28 @@
 }
 
 /* Content taller than the screen grows its section instead of running into the next one. */
-main > #experience.section,
-main > #skills.section {
-  height: auto;
-  min-height: 100svh;
+@media (min-width: 1280px) {
+  main > #experience.section,
+  main > #skills.section {
+    height: auto;
+    min-height: 100svh;
+  }
+}
+
+/* Phones: these two sections fill two whole screens. */
+@media (max-width: 639px) {
+  #work,
+  #skills {
+    --hm: 2;
+  }
+
+  #skills .ecosystem-panel {
+    padding: 16px;
+  }
+
+  #skills .flex-wrap {
+    row-gap: 6px;
+  }
 }
 
 /* Card headings at the 18px set in their markup (the kit's h3 size overrides it). */

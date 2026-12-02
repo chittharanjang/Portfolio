@@ -81,7 +81,7 @@ export default function SkillsEcosystem() {
               <h3 className="text-[18px] font-medium text-[var(--ink)]">
                 Partner &amp; platform ecosystem
               </h3>
-              <p className="mt-1 text-[15px] text-[var(--muted)]">
+              <p className="mt-1 text-[15px] text-[var(--ink)]">
                 Enterprise AI, cloud data, and workflow platforms from my partnership and delivery work.
               </p>
               <div

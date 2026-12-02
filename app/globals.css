@@ -1,0 +1,224 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Subtle section alternation and clean portfolio refinements aligned with system.css */
+.section-surface {
+  background: var(--surface);
+}
+
+.hero--statement {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero--statement .hero__in {
+  height: 100%;
+  justify-content: space-between;
+}
+
+.hero--statement .hero__text {
+  padding-top: var(--s-4);
+}
+
+.hero--statement .hero__facts {
+  margin-top: auto;
+}
+
+.work-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+  border-radius: var(--r-md);
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+
+.work-card h3 {
+  font-family: var(--font-text);
+  font-size: 18px;
+  line-height: 1.35;
+  font-weight: 560;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+
+.work-card__meta {
+  font-size: var(--t-label);
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.work-card__summary {
+  margin: 10px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.work-card__outcome {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.era-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.era-tab {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: var(--r-btn);
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+
+.era-tab:hover {
+  border-color: var(--ink);
+}
+
+.era-tab[aria-selected="true"] {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+
+.exp-item {
+  border-top: 1px solid var(--line);
+  padding-block: 18px;
+}
+
+.exp-item:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.exp-item__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 24px;
+}
+
+.exp-item__title {
+  font-family: var(--font-text);
+  font-size: 18px;
+  font-weight: 560;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 0;
+}
+
+.exp-item__company {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--accent);
+  margin: 2px 0 0;
+}
+
+.exp-item__meta {
+  font-size: 14px;
+  color: var(--muted);
+  text-align: right;
+}
+
+@media (max-width: 639px) {
+  .exp-item__meta {
+    text-align: left;
+  }
+}
+
+.exp-bullets {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: var(--r-sm);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.ecosystem-panel {
+  border-radius: var(--r-lg);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 24px;
+}
+
+.ecosystem-panel .dg {
+  min-height: 360px;
+}
+
+.statement-section .mo-wh__text {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 1.4vw + 17px, 34px);
+  line-height: 1.42;
+  letter-spacing: -0.02em;
+  max-width: 44ch;
+  margin: 0;
+}
+
+/* Phones: the name, LinkedIn button and menu icon do not fit in one row.
+   The same button is in the hero and in the open menu. */
+@media (max-width: 639px) {
+  .nav:not(.is-open) .nav__actions .btn--primary {
+    display: none;
+  }
+}
+
+/* Hero portrait: beside the words on wide screens, under them on phones. */
+.hero__top {
+  display: grid;
+  gap: var(--s-6);
+}
+
+.hero__portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 12%;
+  border-radius: var(--r-md);
+}
+
+@media (min-width: 640px) {
+  .hero__top {
+    grid-template-columns: minmax(0, 1fr) clamp(220px, 32vw, 420px);
+    align-items: start;
+    column-gap: var(--s-7);
+  }
+
+  .hero__portrait {
+    aspect-ratio: 1;
+    max-height: 54svh;
+    margin-top: var(--s-4);
+  }
+}

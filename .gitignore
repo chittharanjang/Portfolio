@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.DS_Store
+.taste-skill
+shots
+*.log
+Profile.pdf
+.agents
+.claude
+*.tsbuildinfo
